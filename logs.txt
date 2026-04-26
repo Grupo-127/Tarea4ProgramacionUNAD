@@ -1,0 +1,3 @@
+2026-04-19 14:18:26.257701 - Nombre inválido
+2026-04-19 14:18:26.258701 - Cliente inválido
+2026-04-19 14:18:26.259702 - No se puede cancelar una reserva no confirmada
